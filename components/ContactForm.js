@@ -82,7 +82,7 @@ export default function ContactForm() {
       </label>
       <label className="block">
         <span className="mb-2 block font-heading text-sm font-semibold">
-          Hotel or company *
+          Company Name *
         </span>
         <input
           className="form-control"
@@ -127,9 +127,9 @@ export default function ContactForm() {
           name="range"
           defaultValue="More than one range"
         >
-          <option>Stainless steel</option>
-          <option>Ceramic</option>
-          <option>Biodegradable</option>
+          <option>Tableware</option>
+          <option>Buffet and Catering</option>
+          <option>Bar Ware</option>
           <option>More than one range</option>
         </select>
       </label>
